@@ -2,7 +2,7 @@
 
 Generate population-weighted US first and last names for test fixtures, demos,
 and simulations. Both name parts are sampled from the cleaned 2020 U.S. Census
-frequently occurring name tables and share a race/Hispanic-origin category.
+frequently occurring name tables and share a race/Hispanic-origin category. Across large batches, generated names distribution appears natural and not have a disproportionately high number people with mismatched ethnic first and last names, etc.  
 
 The Rust library embeds the data and runs offline. The Python library and
 JSON Lines/CSV CLI use the same Rust engine. Optional filters select Census
@@ -12,6 +12,7 @@ sampling process only.
 
 The bundled tables also provide published counts, ranks, and percentages for
 first names and surnames. See the [frequency lookup example](docs/usage.md#look-up-a-names-census-frequency).
+
 
 ## Quick start
 
