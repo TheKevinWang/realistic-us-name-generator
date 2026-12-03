@@ -1,0 +1,9 @@
+role,source_index,name,count,status,rule,reason
+first_name,1308,MALE,27916,exclude,generic_first_name,Exclude the generic sex label from demo first names; retain the separate surname entry and longer names such as MALEK.
+first_name,1658,FEMALE,18872,exclude,generic_first_name,Exclude the generic sex label from demo first names.
+first_name,1707,BOY,18099,exclude,generic_first_name,Exclude the generic sex/child label from demo first names; retain the separate surname entry.
+first_name,1759,GIRL,17158,exclude,generic_first_name,Exclude the generic sex/child label from demo first names; retain the separate surname entry.
+first_name,1875,BABY,15302,exclude,generic_first_name,Exclude the generic infant label from demo first names; the spelling can also be a real name.
+first_name,53615,ALL OTHER NAMES,18794703,exclude,aggregate_label,Publication summary of unpublished spellings; not an individual name entry.
+surname,19069,ANONYMOUS,1425,exclude,demo_placeholder,Explicit demo-output choice to avoid an anonymity placeholder. Census kept this ambiguous spelling; this exclusion does not assert that it cannot be a real surname.
+surname,22529,TEST,1171,exclude,demo_placeholder,Explicit demo-output choice to avoid a testing placeholder. This spelling also appears in earlier surname tables; this exclusion does not assert that it cannot be a real surname.

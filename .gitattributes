@@ -1,0 +1,4 @@
+# Keep byte-audited text artifacts stable across Git checkouts on all platforms.
+src/realistic_us_name_generator/data/census/curation_*.json text eol=lf
+docs/data_quality/*.csv text eol=lf
+docs/data_quality/*.json text eol=lf

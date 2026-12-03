@@ -1,0 +1,38 @@
+{
+  "audited_rows": 210235,
+  "limitations": "Every row was screened by the declared policy; retained entries are not independently verified. Review entries remain sampleable.",
+  "policy_revision": "2026-10-11.1",
+  "policy_sha256": "8579ef08e848febe419b4b2a28042ac3c398ab58350fef3af896bea93b498af7",
+  "tables": {
+    "first_name": {
+      "cleaned_count": 283137277,
+      "cleaned_file": "census_2020_first_names_cleaned.parquet",
+      "cleaned_rows": 53610,
+      "cleaned_sha256": "31fff2089c39772dc0256c43b6b158b942f39b74eb60458ef2ca2f77b5dd46e6",
+      "excluded_count_including_aggregate": 18892050,
+      "excluded_count_without_aggregate": 97347,
+      "excluded_rows": 6,
+      "kept_without_review_rows": 53601,
+      "review_rows": 9,
+      "source_count": 302029327,
+      "source_file": "census_2020_first_names.parquet",
+      "source_rows": 53616,
+      "source_sha256": "855bd167a4268d8a086920dbae2312d3c7bf6ef56515825621cdcfb38d5d51ba"
+    },
+    "surname": {
+      "cleaned_count": 262610385,
+      "cleaned_file": "census_2020_cleaned.parquet",
+      "cleaned_rows": 156617,
+      "cleaned_sha256": "0c472de9be56d1c7c935eaef8b4684e9bc6d94e46b5e1ba5105c1d8671c325fd",
+      "excluded_count_including_aggregate": 2596,
+      "excluded_count_without_aggregate": 2596,
+      "excluded_rows": 2,
+      "kept_without_review_rows": 156588,
+      "review_rows": 29,
+      "source_count": 262612981,
+      "source_file": "census_2020.parquet",
+      "source_rows": 156619,
+      "source_sha256": "3cf460768b310aa39dc86eb8eeb609792f496c2ecb54fb559999255b980575bd"
+    }
+  }
+}

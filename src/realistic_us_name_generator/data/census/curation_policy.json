@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "policy_revision": "2026-10-11.1",
+  "description": "Conservative demo-output cleanup. Exclusions are product-policy choices, not claims that a spelling can never be a real name. Review entries remain sampleable. Short names, first/surname overlaps, rarity, and ordinary English words are not automatic exclusions.",
+  "exclusions": {
+    "first_name": {
+      "ALL OTHER NAMES": {"rule": "aggregate_label", "reason": "Publication summary of unpublished spellings; not an individual name entry."},
+      "BABY": {"rule": "generic_first_name", "reason": "Exclude the generic infant label from demo first names; the spelling can also be a real name."},
+      "BOY": {"rule": "generic_first_name", "reason": "Exclude the generic sex/child label from demo first names; retain the separate surname entry."},
+      "GIRL": {"rule": "generic_first_name", "reason": "Exclude the generic sex/child label from demo first names; retain the separate surname entry."},
+      "MALE": {"rule": "generic_first_name", "reason": "Exclude the generic sex label from demo first names; retain the separate surname entry and longer names such as MALEK."},
+      "FEMALE": {"rule": "generic_first_name", "reason": "Exclude the generic sex label from demo first names."}
+    },
+    "surname": {
+      "ANONYMOUS": {"rule": "demo_placeholder", "reason": "Explicit demo-output choice to avoid an anonymity placeholder. Census kept this ambiguous spelling; this exclusion does not assert that it cannot be a real surname."},
+      "TEST": {"rule": "demo_placeholder", "reason": "Explicit demo-output choice to avoid a testing placeholder. This spelling also appears in earlier surname tables; this exclusion does not assert that it cannot be a real surname."}
+    }
+  },
+  "review_terms": [
+    "ADULT", "ALL", "ANONYMOUS", "BABY", "BABYBOY", "BABYGIRL", "BOY", "BROTHER", "CHILD", "DAUGHTER", "DOE", "DOCTOR", "DONTKNOW", "DONOTKNOW", "DR", "EIGHT", "ELDERLY", "FATHER", "FEMALE", "FIFTH", "FIRST", "FIVE", "FOUR", "FOURTH", "GIRL", "GRANDDAUGHTER", "GRANDSON", "GUEST", "HOUSEHOLDER", "HUSBAND", "II", "III", "INFANT", "IV", "JR", "MALE", "MISS", "MOTHER", "MR", "MRS", "MS", "NA", "NAMES", "NINE", "NONAME", "NONE", "NOTAVAILABLE", "NOTPROVIDED", "NULL", "OCCUPANT", "ONE", "PERSON", "PERSONA", "RESIDENT", "ROOMMATE", "SECOND", "SEVEN", "SINGLE", "SISTER", "SIX", "SON", "SR", "STUDENT", "TEN", "TENANT", "TEST", "TESTING", "THIRD", "THIRTY", "THREE", "TWENTY", "TWO", "UNIDENTIFIED", "UNKNOWN", "UNNAMED", "VACANT", "VISITOR", "WIFE"
+  ],
+  "review_fragments": ["UNKNOWN", "UNKNOW", "UNKOWN", "NONAME", "NOTPROVIDED", "NOTAVAILABLE", "DONTKNOW", "DONOTKNOW", "BABYBOY", "BABYGIRL", "ANONYMOUS"]
+}
